@@ -1,0 +1,173 @@
+
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Logboek met bolletjes</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap');
+
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', sans-serif;
+    background-color: #E5D6C5;
+    color: #2B2B2B;
+    text-align: right;
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+
+  header {
+    border-bottom: 2px solid #c65858;
+    padding: 30px 60px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    position: relative;
+    z-index: 10;
+  }
+
+  header h1 {
+    font-weight: 600;
+    font-size: 1.8rem;
+    color: #2B2B2B;
+    margin: 0;
+  }
+
+  main {
+    padding: 60px 10%;
+    max-width: 900px;
+    margin-left: auto;
+    position: relative;
+    z-index: 5;
+  }
+
+  .log-entry {
+    border-right: 3px solid #592e2e;
+    padding: 25px 30px;
+    margin-bottom: 50px;
+    position: relative;
+    background-color: #CBAF96;
+    box-shadow: 10px 10px 30px rgba(214, 51, 132, 0.05);
+    transition: transform 0.3s ease;
+  }
+
+  .log-entry:hover {
+    transform: translateX(-5px);
+  }
+
+  .log-date {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #592e2e;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+
+  .log-title {
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+  }
+
+  .log-text {
+    font-size: 1rem;
+    color: #2B2B2B;
+  }
+
+  .add-entry {
+    display: inline-block;
+    border: 1px solid #d2cfcf;
+    color: #dfa89c;
+    padding: 10px 25px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+  }
+
+  .add-entry:hover {
+    background-color: #E4A0B7;
+    color: rgb(224, 171, 182);
+  }
+
+  footer {
+    border-top: 1px solid #f0f0f0;
+    padding: 20px 60px;
+    font-size: 0.85rem;
+    color: #dfbb9c;
+    position: relative;
+    z-index: 10;
+  }
+
+  @media (max-width: 768px) {
+    main {
+      padding: 40px 5%;
+    }
+    .log-entry {
+      padding: 20px;
+    }
+  }
+
+  /* Achtergrond bolletjes */
+  .background-dots {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    z-index: -1;
+  }
+
+  .background-dots span {
+    position: absolute;
+    display: block;
+    border-radius: 50%;
+    width: 140px;
+    height: 140px;
+    background: radial-gradient(circle at 30% 30%, rgba(250, 72, 75, 0.35), rgba(250, 72, 75, 0.35));
+    filter: blur(3px);
+    animation: floatDots 18s ease-in-out infinite;
+  }
+
+  .background-dots span:nth-child(1) { top: 10%; left: 15%; animation-delay: 0s; }
+  .background-dots span:nth-child(2) { top: 50%; left: 70%; width:180px; height:180px; animation-delay:3s; background: radial-gradient(circle at 40% 40%, rgba(228,160,183,0.3), rgba(188,204,238,0.05)); }
+  .background-dots span:nth-child(3) { top: 75%; left: 25%; width:100px; height:100px; animation-delay:6s; }
+  .background-dots span:nth-child(4) { top: 30%; left: 80%; width:120px; height:120px; animation-delay:9s; background: radial-gradient(circle at 40% 40%, rgba(228,160,183,0.25), rgba(188,204,238,0.05)); }
+  .background-dots span:nth-child(5) { top: 85%; left: 50%; width:160px; height:160px; animation-delay:12s; }
+
+  @keyframes floatDots {
+    0% { transform: translateY(0px) scale(1); opacity: 0.6; }
+    50% { transform: translateY(-25px) scale(1.1); opacity: 0.9; }
+    100% { transform: translateY(0px) scale(1); opacity: 0.6; }
+  }
+</style>
+</head>
+<body>
+
+  <div class="background-dots">
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+  </style>
+</head>
+<body>
+  <header>
+    <h1>HTML files & CSS</h1>
+  </header>
+
+  <main>
+    <div class="log-entry">
+      <div class="log-date">les 4</div>
+      <div class="log-title">Ik heb mijn ingangschermen in ChatGPT gestoken en gevraagd om van die schermen een HTML en CSS file te maken. Ik heb ook geexperimenteerd met de Netlify-app.</div>
+      <div class="log-text">
+        
+      </div>
+    </div>
+</body>
+</html>
